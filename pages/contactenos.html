@@ -4,23 +4,85 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
      <header>
              
-        <h1>Contactanos</h1>
-        <h2>Envianos tu mensaje</h2>
+        <h1>Chispa Rosa</h1>
+        
              
               <nav>
+                 <ul>
+                 <li><a href="../index.html">Inicio</a></li>
+                 <li><a href="categorias.html">Categorias</a></li>
+                 <li><a href="ofertas.html">Ofertas</a></li> 
+                 <li><a href="quienes somos.html">Quienes Somos</a></li>
+                 <li><a href="#">Contacto</a></li>
+                 </ul>
                  
-                <a href="../index.html">Inicio</a>
-                 <a href="categorias.html">categorias</a>
-                 <a href="tienda.html">Tienda</a> 
-                 <a href="quienes somos.html">Quienes Somos</a>
-                 <a href="#">Contacto</a>
-
-                 
-              </nav>
+                </nav>
     
+<main>
+    <h1>Ingresa tus Datos</h1>
+    <div class="container-contacto">
+        <form id="contact-form" novalidate>
+           <div class="nombre">
+            <label for="Nombre">Nombre</label>
+             <input type="text" Id="Nombre" placeholder="Ingrese nombre completo"required/></input>
+             <br>
+            </div>
+
+            <div class="apellido">
+            <label for="Apellido">Apellido</label>
+            <input type="text" id="Apellido"></input>
+            </div>
+            <br>
+            
+            <div class="email">
+            <label for="Email">Email</label>
+            <input type="Email" Id="Email" placeholder="dyango@fmail.com" required/></input>
+            </div>
+            <br>
+     
+            <div class="asunto">
+            <label for="Asunto">Asunto</label>
+            <input text="Asunto" Id="Asunto" placeholder="accesorio"required/></input>
+            </div>
+            <br>
+
+            <div class="mensaje">
+            <label for="Mensaje">Mensaje</label>
+            <textarea Id="Mensaje" name="mensaje" placeholder="escribe tu mensaje"required></textarea>
+            </div>
+            <br>
+           
+            <div class="enviar">
+           <input type="submit" value="Enviar"></input>
+            </div>
+       </form>
+    </div>  
+</main>
+
+
+    <!---------------------------PIE DE PAGINA-------------------------->
+    <footer>
+        <h2>Redes sociales</h2>
+        <ul>
+            <li>Instagram</li>
+            <li>facebook</li>
+        </ul>
+        <h2>Contactanos</h2>
+        <ul>
+            <li>Email</li>
+        </ul>
+        <p>Sitio creado por Lukas</p>
+
+
+    </footer>
+
+
+
+
 </body>
 </html>
