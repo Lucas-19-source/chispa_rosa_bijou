@@ -1,0 +1,98 @@
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+
+.contacto {
+  padding: 60px 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+
+  h2 {
+    @include titulo-seccion;;
+  }
+
+  .subtitulo {
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+  }
+}
+
+.contacto-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: stretch; 
+}
+
+.formulario {
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+
+  .campo-doble {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .campo {
+    margin-bottom: 20px;
+    
+    label {
+      display: block;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 2px solid #e0e0e0;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      transition: 0.3s;
+      font-family: inherit;
+
+      &:focus {
+        outline: none;
+        border-color: #F8BBD0;
+        box-shadow: 0 0 0 3px rgba(248, 187, 208, 0.2);
+      }
+    }
+
+    textarea {
+      resize: vertical;
+    }
+  }
+
+  .btn-enviar {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #81D4FA, #F8BBD0); // 
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(248, 187, 208, 0.4);
+    }
+  }
+}
+
+.mapa {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  min-height: 500px; // misma altura que el form
+}

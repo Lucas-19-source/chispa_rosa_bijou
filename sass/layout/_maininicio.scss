@@ -1,0 +1,135 @@
+
+
+
+main {
+
+.hero-beads {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  padding: 100px 8%;
+  min-height: 85vh;
+  background: linear-gradient(135deg, #fff5f8 0%, #f0f9ff 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Mostacillas decorativas flotando */
+.bead-decor {
+  position: absolute;
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.bead-1 {
+  width: 20px;
+  height: 20px;
+  background: #ff6b9d;
+  top: 15%;
+  left: 5%;
+  animation-delay: 0s;
+}
+
+.bead-2 {
+  width: 15px;
+  height: 15px;
+  background: #4ecdc4;
+  top: 60%;
+  left: 6%;
+  animation-delay: 2s;
+}
+
+.bead-3 {
+  width: 25px;
+  height: 25px;
+  background: #ffe66d;
+  top: 20%;
+  right: 48%;
+  animation-delay: 4s;
+}
+
+@keyframes float {
+ 0%, 100% { transform: translateY(0px); }
+ 50% { transform: translateY(-20px); }
+}
+
+.hero-eyebrow {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ff6b9d;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.hero-title {
+  font-size: clamp(42px, 6vw, 68px);
+  font-weight: 700;
+  line-height: 1.1;
+  color: #2d3436;
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #636e72;
+  margin-bottom: 35px;
+  max-width: 480px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 107, 157, 0.3);
+  margin-top: 25px;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 107, 157, 0.4);
+}
+
+.btn-outline {
+  padding: 15px 35px;
+  background: transparent;
+  color: #2d3436;
+  text-decoration: none;
+  border: 2px solid #2d3436;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-top: 25px;
+}
+
+.btn-outline:hover {
+  background: #2d3436;
+  color: white;
+}
+
+
+.hero-visual img {
+  width: 50%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.12);
+  transform: rotate(2deg);
+  transition: transform 0.4s ease;
+}
+
+.hero-visual img:hover {
+  transform: rotate(0deg) scale(1.02);
+}
+}

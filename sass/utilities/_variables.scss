@@ -1,0 +1,34 @@
+//Variables
+$color-bg-header : rgb(252, 216, 234);
+$height-header : 15vh;
+
+
+
+/*--------------categoria--------------------------*/
+// Tipografías Chispa Rosa
+$font-titulo: 'Poppins', sans-serif;
+$font-size-titulo: 2.5rem;
+$font-weight-titulo: 700;
+$margin-titulo: 40px 0 30px;
+
+// Colores que usa tu mixin
+$texto-negro: rgb(12, 12, 12);
+$bg-main: #f2e7eb; // el rosa clarito del ::after
+
+$texto-negro: rgb(12, 12, 12); // color de h2
+$border-gris: #e6e6e6; // borde de las cards
+$bg-card: white;
+$sombra-suave: rgba(0, 0, 0, 0.1);
+$sombra-hover: rgba(0, 0, 0, 0.15);
+
+// Medidas
+$img-width: 150px;
+$card-width: 280px;
+$card-padding: 16px;
+$border-radius-card: 8px;
+$border-radius-img: 4px;
+$margin-card: 1%;
+
+// Layout
+$container-height: 70vh;
+$container-bottom: 40px;

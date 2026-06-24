@@ -1,0 +1,75 @@
+  
+@use "variables"as *;
+
+
+  /*----- Mixin para títulos de sección h2----------*/
+@mixin mobile {
+  @media screen and (max-width: 768px) {
+    @content;
+  }
+}
+  @mixin titulo-seccion {
+  font-family: $font-titulo;
+  font-size: $font-size-titulo;
+  font-weight: $font-weight-titulo;
+  color: $texto-negro;
+  text-align: center;
+  margin: $margin-titulo;
+  position: relative;
+
+  @include mobile {
+    font-size: 1.8rem; // más chico en celu
+  }
+  
+  // Detalle rosa Chispa abajo del título
+  &::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: $bg-main; // rosa clarito
+    margin: 10px auto 0;
+    border-radius: 2px;
+  }
+  
+}
+
+// Mixin para las cards de producto
+@mixin card-producto {
+    display: flex;
+    flex-direction: column;
+  margin: $margin-card;
+  border: 1px solid $border-gris;
+  border-radius: $border-radius-card;
+  padding: $card-padding;
+  background: $bg-card;
+  box-shadow: 0 2px 8px $sombra-suave;
+  width: $card-width;
+  transition: box-shadow 0.2s;
+  
+  &:hover {
+    box-shadow: 0 4px 12px $sombra-hover;
+  }
+  
+  img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: $border-radius-img;
+  }
+}
+
+// Mixin para centrar el container
+@mixin container-flex {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-around;
+  position: relative;
+  bottom: $container-bottom;
+}
+@include mobile {
+    .contenido {
+      grid-template-columns: 1fr; // en celu va 1 abajo del otro
+      text-align: center;
+    }
+  }

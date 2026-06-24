@@ -1,0 +1,78 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.quienes-somos {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+
+  h2 {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .contenido {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start; // alineado arriba, queda más pro
+    
+    background: #f8d7e7;
+    padding: 40px;
+    border-radius: 25px;
+    border: 2px solid #e69ac5;
+
+    .texto {
+      flex: 1; // 🔥 ESTO es clave: que ocupe todo el espacio sobrante
+      
+      p {
+        text-align: left;
+        font-size: 1.1rem;
+        line-height: 1.8;
+        font-style: italic;
+        margin: 0;
+        white-space: normal; // que no se corte palabra por palabra
+      }
+    }
+
+    .imagen-trabajando {
+      flex: 0 0 300px; // 🔥 ancho fijo: no crece, no se achica, mide 300px
+      
+      img {
+        width: 100%; // ocupa los 300px del contenedor
+        height: auto;
+        border-radius: 12px;
+        display: block;
+      }
+    }
+  }
+
+  @include mobile {
+    .contenido {
+      flex-direction: column;
+      padding: 30px 20px;
+
+      .imagen-trabajando {
+        flex: 0 0 auto; // en celu que se adapte
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+      }
+    }
+  }
+}
+
+  .valores {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    border-top: 2px solid rgba(255,255,255,0.5);
+    padding-top: 30px;
+
+    .valor {
+      .icono {
+        font-size: 2.5rem;
+        display: block;
+        margin-bottom: 8px;
+      }
+    }
+  }

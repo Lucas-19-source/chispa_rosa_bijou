@@ -1,0 +1,33 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+
+
+main {
+    background-color:$bg-main;
+     h2{
+        @include titulo-seccion;
+     } 
+     
+main img {
+    width: $img-width;
+}
+ }
+.container {
+   @include container-flex;
+}
+.container-contacto {
+ height: 70vh;
+ bottom: 40px;
+}
+.content-box{
+  @include card-producto;
+}
+.producto:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+}
+.producto img {
+  width: 100%;
+  border-radius: 4px;
+}
