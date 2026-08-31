@@ -210,9 +210,12 @@ main main img {
 .container {
   display: flex;
   align-items: stretch;
-  justify-content: space-around;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
   position: relative;
   bottom: 40px;
+  padding: 0 10px;
 }
 
 .container-contacto {
@@ -389,6 +392,7 @@ main main img {
 .quienes-somos .contenido .imagen-trabajando img {
   width: 100%;
   height: auto;
+  max-width: 100%;
   border-radius: 12px;
   display: block;
 }
@@ -436,20 +440,27 @@ main main img {
 /* media querie Mobile header ------------------------------------------------------------------*/
 @media (max-width: 768px) {
   header {
-    padding: 18px 0 12px 0;
+    padding: 15px 0 10px 0;
+    height: auto;
+  }
+  h1 {
+    font-size: 28px;
   }
   nav ul {
-    gap: 18px;
-    font-size: 0.95rem;
+    gap: 12px;
+    font-size: 0.85rem;
     flex-wrap: wrap;
     justify-content: center;
+  }
+  nav ul li a {
+    padding: 8px 12px;
   }
   .hero-beads {
     display: grid;
     grid-template-columns: 1fr;
-    padding: 40px 6%;
+    padding: 30px 5%;
     text-align: center;
-    gap: 35px;
+    gap: 25px;
   }
   .hero-buttons {
     justify-content: center;
@@ -458,8 +469,8 @@ main main img {
     order: -1;
   }
   .hero-visual img {
-    width: 85%;
-    max-width: 350px;
+    width: 90%;
+    max-width: 300px;
   }
   .bead-decor {
     display: none;
@@ -469,8 +480,53 @@ main main img {
     justify-content: center;
   }
   .content-box {
-    width: 45%;
-    min-width: 160px;
+    width: 85%;
+    min-width: unset;
+    max-width: 300px;
+  }
+  .footer-chispa {
+    padding: 30px 20px 15px;
+  }
+}
+
+/* Media query para teléfonos pequeños -----------------------------------------------------------*/
+@media (max-width: 480px) {
+  header {
+    padding: 12px 0 8px 0;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  nav ul {
+    gap: 8px;
+    font-size: 0.8rem;
+  }
+  nav ul li a {
+    padding: 6px 10px;
+  }
+  .hero-beads {
+    padding: 20px 4%;
+    gap: 20px;
+  }
+  .hero-title {
+    font-size: clamp(28px, 8vw, 42px);
+  }
+  .hero-text {
+    font-size: 16px;
+  }
+  .btn-primary,
+  .btn-outline {
+    padding: 12px 20px;
+    font-size: 0.9rem;
+  }
+  .content-box {
+    width: 95%;
+  }
+  .footer-chispa {
+    padding: 25px 15px 10px;
+  }
+  .footer-chispa .footer-contenido {
+    gap: 20px;
   }
 }
 /*------mediaquerie mobile categoria---------*/
