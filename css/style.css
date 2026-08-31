@@ -457,7 +457,7 @@ main main img {
   .hero-visual {
     order: -1;
   }
-  .hero visual img {
+  .hero-visual img {
     width: 85%;
     max-width: 350px;
   }
